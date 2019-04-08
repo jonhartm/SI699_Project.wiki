@@ -16,4 +16,11 @@ We were interested in a general two part analysis of the data:
 
 ## Background
 ### Literature Review
-Our project shares many similarities with others involving building a prediction model and performing a feature analysis for such programs/platforms as [Kickstarter](https://www.kickstarter.com/) and [Kiva](https://www.kiva.org/). To get an understanding of where to begin and the type of work that's already been done on similar platforms, we 
+Our project shares many similarities with others involving building a prediction model and performing a feature analysis for such programs/platforms as [Kickstarter](https://www.kickstarter.com/) and [Kiva](https://www.kiva.org/). To get an understanding of where to begin and the type of work that's already been done on similar platforms, we look at the following papers:
+* [A Better World for All: Understanding and Promoting Micro-finance Activities in Kiva.org](https://smartech.gatech.edu/bitstream/handle/1853/49182/GT-CSE-2013-03.pdf?sequence=1&isAllowed=y) by Jangel Choo, Changhyun Lee, Daniel Lee, Hongyuan Zha, and Haesun Park
+* [Kiva.org: Crowd-Sourced Microfinance & Cooperation in Group Lending](https://dash.harvard.edu/bitstream/handle/1/3757699/Hartley_Kiva_DASH.pdf) by Scott Hartley
+* [Understanding pro-social landing: prediction of funding time using loan descriptions on Kiva](https://cs224d.stanford.edu/reports/ShenYin.pdf) by Zi Yin and Yuanyuan Shen
+
+### Data Set
+#### DonorsChoose
+The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV.
