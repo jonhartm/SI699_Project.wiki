@@ -24,3 +24,23 @@ Our project shares many similarities with others involving building a prediction
 ### Data Set
 #### DonorsChoose
 The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV.
+
+#### National Center for Education Statistics
+
+#### US Census Bureau
+
+### Data Exploration
+
+### Baseline Classifier/Evaluation
+
+### Methodology
+
+### Findings and Outcomes
+
+### Discussion
+
+### Limitations
+
+### Authors and Acknowledgement
+
+### Project Status
