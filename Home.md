@@ -21,15 +21,19 @@ Our project shares many similarities with others involving building a prediction
 * [Kiva.org: Crowd-Sourced Microfinance & Cooperation in Group Lending](https://dash.harvard.edu/bitstream/handle/1/3757699/Hartley_Kiva_DASH.pdf) by Scott Hartley
 * [Understanding pro-social landing: prediction of funding time using loan descriptions on Kiva](https://cs224d.stanford.edu/reports/ShenYin.pdf) by Zi Yin and Yuanyuan Shen
 
-### Data Set
+### Data Sets
 #### DonorsChoose
 The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV.
 
 #### National Center for Education Statistics
+The Department of Education has a primary database, [The Common Core of Data](https://nces.ed.gov/ccd/), which contains Public Elementary/Secondary School Universe Survey Data dating back to 1986. These data files include basic information and descriptive statistics&mdash;such as student membership by grade, race/ethnicity, and sex and counts of students eligible for free or reduced-price lunches&mdash;about all public elementary and secondary schools in the US.
+
+We built a data set for the years corresponding with our DonorsChoose.org data set and unfortunately were met with three different file structures which we had to consolidate and match. Prior to 2007, the data files were saved as DAT files and separated by states A-I, K-N, and O-W respectively. From 2007-2014, the files were consolidated into one single data file. Finally, from 2014 onward, the data is separated by geographic data, lunch program eligibility, school characteristics, staff, membership, and directory.
 
 #### US Census Bureau
 
 ### Data Exploration
+#### Baseline Features
 
 ### Baseline Classifier/Evaluation
 
