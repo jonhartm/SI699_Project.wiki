@@ -62,10 +62,27 @@ To determine a baseline for evaluation against our future prediction models, we 
 What was most surprising about the above features was the importance of a teacher's Teacher for America status and their honorific. A teacher who is a part of the Teach for America program and who had the title of "Mrs." was more likely to have their projects fully funded.
 
 #### Baseline Classifier
-After running a logistic regression on our features, we calculated an F1 score of ~0.4997. 
+After running a logistic regression on our features, we calculated an F1 score of ~0.4997. We then tried a random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
 
-### Methodology
-Our primary task in this project was 
+![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
+
+## Methodology
+### Feature Exploration/Selection
+From our list of features determined by logistic regression greedy feature selection, we ran chi square tests on features and ranked them to determine the top 10:
+* Teach for America status
+* Rural
+* Urban
+* Mrs.
+* Ms.
+* April
+* May
+* September
+* High Poverty
+* Highest Poverty
+
+### Geospatial Data
+
+### Text Analysis
 
 ### Findings and Outcomes
 
