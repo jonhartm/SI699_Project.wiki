@@ -23,7 +23,7 @@ Our project shares many similarities with others involving building a prediction
 
 ### Data Sets
 #### DonorsChoose
-The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV.
+The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV. Additionally, the data from the [API](https://research.donorschoose.org/t/download-opendata/33) is separated in the following files/categories: project, donation, project resource, project essays, giving page, projects associated with each giving page, and gift card. The primary focus of our project will be on the projects and project essays data.
 
 #### National Center for Education Statistics
 The Department of Education has a primary database, [The Common Core of Data](https://nces.ed.gov/ccd/), which contains Public Elementary/Secondary School Universe Survey Data dating back to 1986. These data files include basic information and descriptive statistics&mdash;such as student membership by grade, race/ethnicity, and sex and counts of students eligible for free or reduced-price lunches&mdash;about all public elementary and secondary schools in the US.
@@ -33,6 +33,17 @@ We built a data set for the years corresponding with our DonorsChoose.org data s
 #### US Census Bureau
 
 ### Data Exploration
+After downloading and importing the data, we had to do some data cleaning which primarily involved recasting some categorical and Boolean columns. Our initial exploration of the data allowed us to see that:
+* There are 1.2 million project records
+    + About 70.5% of projects are funded
+    + 45% of projects are funded within the first 30 days of it's posting date
+    + The median asking price for projects is $425
+    + There is approximately 1-6 donors per project
+* There are 6.5 million donations made
+    + The median donation amount is $85
+    + The most common donation amount is $25
+
+
 #### Baseline Features
 
 ### Baseline Classifier/Evaluation
