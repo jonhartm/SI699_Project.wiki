@@ -43,12 +43,29 @@ After downloading and importing the data, we had to do some data cleaning which 
     + The median donation amount is $85
     + The most common donation amount is $25
 
+Below is a bar plot of 
+![DonorsChoose Funds by Grade Level](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/fundsbygrade.PNG)
 
+### Baseline Features & Classifier/Evaluation
 #### Baseline Features
+To determine a baseline for evaluation against our future prediction models, we ran a basic feature analysis the following features to be most significant in determining project success:
+* rural vs. urban
+* poverty level
+* subject area (sports, music, environmental science; fitness, language, college prep)
+* resource type
+* number of students impact
+* state
+* project cost
+* Teaching for America status
+* Honorific
 
-### Baseline Classifier/Evaluation
+What was most surprising about the above features was the importance of a teacher's Teacher for America status and their honorific. A teacher who is a part of the Teach for America program and who had the title of "Mrs." was more likely to have their projects fully funded.
+
+#### Baseline Classifier
+After running a logistic regression on our features, we calculated an F1 score of ~0.4997. 
 
 ### Methodology
+Our primary task in this project was 
 
 ### Findings and Outcomes
 
