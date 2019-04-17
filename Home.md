@@ -30,8 +30,6 @@ The Department of Education has a primary database, [The Common Core of Data](ht
 
 We built a data set for the years corresponding with our DonorsChoose.org data set and unfortunately were met with three different file structures which we had to consolidate and match. Prior to 2007, the data files were saved as DAT files and separated by states A-I, K-N, and O-W respectively. From 2007-2014, the files were consolidated into one single data file. Finally, from 2014 onward, the data is separated by geographic data, lunch program eligibility, school characteristics, staff, membership, and directory.
 
-#### US Census Bureau
-
 ### Data Exploration
 After downloading and importing the data, we had to do some data cleaning which primarily involved recasting some categorical and Boolean columns. Our initial exploration of the data allowed us to see that:
 * There are 1.2 million project records
@@ -43,15 +41,17 @@ After downloading and importing the data, we had to do some data cleaning which 
     + The median donation amount is $85
     + The most common donation amount is $25
 
-Below is a bar plot of 
 ![DonorsChoose Funds by Grade Level](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/fundsbygrade.PNG)
 
-### Baseline Features & Classifier/Evaluation
-#### Baseline Features
-To determine a baseline for evaluation against our future prediction models, we ran a basic feature analysis the following features to be most significant in determining project success:
+Above is a bar chart that represents the funding status of all projects as separated by grade level.
+
+### Baseline Classifier/Evaluation
+To determine a baseline for evaluation against our future prediction models, we ran a greedy logistic regression and found the following features to be most significant in determining project success:
 * rural vs. urban
 * poverty level
-* subject area (sports, music, environmental science; fitness, language, college prep)
+* subject area
+    + positively associated subject areas: sports, music, environmental science
+    + negatively associated subject areas: fitness, language, college prep
 * resource type
 * number of students impact
 * state
@@ -59,15 +59,16 @@ To determine a baseline for evaluation against our future prediction models, we 
 * Teaching for America status
 * Honorific
 
-What was most surprising about the above features was the importance of a teacher's Teacher for America status and their honorific. A teacher who is a part of the Teach for America program and who had the title of "Mrs." was more likely to have their projects fully funded.
-
-#### Baseline Classifier
-After running a logistic regression on our features, we calculated an F1 score of ~0.4997. We then tried a random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
-
-![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
+What was most surprising about the above features was the importance of a teacher's Teacher for America status and their honorific. A teacher who is a part of the Teach for America program or who had the title of "Mrs." or "Ms." was more likely to have their projects fully funded. 
 
 ## Methodology
 ### Feature Exploration/Selection
+A greedy logistic regression gave us an F1 score of ~0.4997 and so we then tried a few other prediction models including: random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
+
+![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
+
+From our original list, we discovered a few other features that were significant to our model such as the month in which the project was submitted, the log of the total price of the project, and the log value of the number of students reached. We also came across many other features&mdash;day of the week, magnet/charter school status, poverty level&mdash;were not significant and didn't work out when attempting to improve our model.
+
 From our list of features determined by logistic regression greedy feature selection, we ran chi square tests on features and ranked them to determine the top 10:
 * Teach for America status
 * Rural
