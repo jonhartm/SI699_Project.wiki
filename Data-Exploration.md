@@ -1,4 +1,4 @@
-## Data Exploration
+## Summary Statistics
 After downloading and importing the data, we had to do some data cleaning which primarily involved recasting some categorical and Boolean columns. Our initial exploration of the data allowed us to see that:
 * There are 1.2 million project records
     + About 70.5% of projects are funded
