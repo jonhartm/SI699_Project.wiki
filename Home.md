@@ -45,6 +45,14 @@ After downloading and importing the data, we had to do some data cleaning which 
 
 Above is a bar chart that represents the funding status of all projects as separated by grade level.
 
+## Maps
+![Projects by State](https://github.com/jonhartm/SI699_Project/blob/master/images/overall_map.png)
+Looking at the number of projects by state in the map above, we can see that there are more teachers on the East Coast, Midwest, and South asking for assistance than on the West Coast. Additionally, on the West Coast, the project requests appear to be coming from Washington and California.
+
+We decided then to look at things regionally and if you look at the map below, 
+
+![Completion Rate by State](https://github.com/jonhartm/SI699_Project/blob/master/images/compl_rate_overall_map.png)
+
 ### Baseline Classifier/Evaluation
 To determine a baseline for evaluation against our future prediction models, we ran a greedy logistic regression and found the following features to be most significant in determining project success:
 * rural vs. urban
