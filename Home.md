@@ -12,7 +12,7 @@ Our capstone project for the [University of Michigan's Master of Science in Info
 We were interested in a general two part analysis of the data:
 * A trend analysis to see if we could uncover any interesting patterns regarding educational funding in the United States
     + As DonorsChoose.org classroom projects are the education equivalent of a GoFundMe, we thought that we might be able to identify particular needs in terms of consumables, resources, or basic supplies for given schools or districts.
-* To find out if there were any particular features of a DonorsChoose classroom projects that we could identify as having a significant impact on the end result: completed funding or failed and expired. To this end, we analyzed the initial dataset, performed some linguistic analysis of project essays, and expanded the dataset with other data from the US Census Bureau and the National Center for Education Statistics
+* To find out if there were any particular features of a DonorsChoose classroom projects that we could identify as having a significant impact on the end result: completed funding or failed and expired. To this end, we analyzed the initial dataset, performed some linguistic analysis of project essays, and expanded the dataset with other data from the National Center for Education Statistics
 
 ## Background
 ### Literature Review
