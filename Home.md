@@ -6,12 +6,12 @@ Maintained by [Jonathan Hartman](https://github.com/jonhartm) and [Tammy Nguyen]
 _Last Updated: April 1, 2019_
 
 ## What is this?
-Our capstone project for the [University of Michigan's Master of Science in Information](https://www.si.umich.edu/content/msi) Program. We decided to analyze a public data set provided by [DonorChoose.org](https://research.donorschoose.org/t/download-opendata/33) published in 2016 which contains information about all DonarChoose classroom projects. Things like project descriptions, donation information, and resource requests are included in this dataset which spans from 2002 through 2016.
+Our capstone project for the [University of Michigan's Master of Science in Information](https://www.si.umich.edu/content/msi) Program. We decided to analyze a public data set provided by [DonorsChoose.org](https://research.donorschoose.org/t/download-opendata/33) published in 2016 which contains information about all DonarsChoose.org classroom projects. Things like project descriptions, donation information, and resource requests are included in this dataset which spans from 2002 through 2016.
 
 ## What are we doing?
 We were interested in a general two part analysis of the data:
 * A trend analysis to see if we could uncover any interesting patterns regarding educational funding in the United States
-    + As DonorsChoose classroom projects are the education equivalent of a GoFundMe, we thought that we might be able to identify particular needs in terms of consumables, resources, or basic supplies for given schools or districts.
+    + As DonorsChoose.org classroom projects are the education equivalent of a GoFundMe, we thought that we might be able to identify particular needs in terms of consumables, resources, or basic supplies for given schools or districts.
 * To find out if there were any particular features of a DonorsChoose classroom projects that we could identify as having a significant impact on the end result: completed funding or failed and expired. To this end, we analyzed the initial dataset, performed some linguistic analysis of project essays, and expanded the dataset with other data from the US Census Bureau and the National Center for Education Statistics
 
 ## Background
@@ -22,7 +22,7 @@ Our project shares many similarities with others involving building a prediction
 * [Understanding pro-social landing: prediction of funding time using loan descriptions on Kiva](https://cs224d.stanford.edu/reports/ShenYin.pdf) by Zi Yin and Yuanyuan Shen
 
 ### Data Sets
-#### DonorsChoose
+#### DonorsChoose.org
 The data set is composed of two parts: a compressed CSV which contains data spanning from September 2009 to October 2016 and an API which covers all projects. Unfortunately, both parts don't match up entirely; there are some variables in the CSV that aren't in the API and the API contains variables such as image information and more detailed teacher and school information that aren't included in the CSV. Additionally, the data from the [API](https://research.donorschoose.org/t/download-opendata/33) is separated in the following files/categories: project, donation, project resource, project essays, giving page, projects associated with each giving page, and gift card. The primary focus of our project will be on the projects and project essays data.
 
 #### National Center for Education Statistics
