@@ -30,7 +30,7 @@ The Department of Education has a primary database, [The Common Core of Data](ht
 
 We built a data set for the years corresponding with our DonorsChoose.org data set and unfortunately were met with three different file structures which we had to consolidate and match. Prior to 2007, the data files were saved as DAT files and separated by states A-I, K-N, and O-W respectively. From 2007-2014, the files were consolidated into one single data file. Finally, from 2014 onward, the data is separated by geographic data, lunch program eligibility, school characteristics, staff, membership, and directory.
 
-### Data Exploration
+## Data Exploration
 After downloading and importing the data, we had to do some data cleaning which primarily involved recasting some categorical and Boolean columns. Our initial exploration of the data allowed us to see that:
 * There are 1.2 million project records
     + About 70.5% of projects are funded
@@ -44,62 +44,6 @@ After downloading and importing the data, we had to do some data cleaning which 
 ![DonorsChoose Funds by Grade Level](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/fundsbygrade.PNG)
 
 Above is a bar chart that represents the funding status of all projects as separated by grade level.
-
-## Maps
-![Projects by State](https://github.com/jonhartm/SI699_Project/blob/master/images/overall_map_cropped.png)
-Looking at the number of projects by state in the map above, we can see that there are more teachers on the East Coast, Midwest, and South asking for assistance than on the West Coast. Additionally, on the West Coast, the project requests appear to be coming from Washington and California.
-
-We decided then to look at things regionally and in the map below you can see the project completion rate by state where the darker blue indicates a lower completion rate. The southern states, such as South Carolina, Georgia, and Alabama have a lower completion rate compared to Washington or New Hampshire.
-
-![Completion Rate by State](https://github.com/jonhartm/SI699_Project/blob/master/images/compl_rate_overall_map_cropped.png))
-
-We wondered if perhaps this data was skewed by the resources asked and when we plotted the most commonly requested resource by state (below), it was interesting to discover that the majority of country requested supplies (like books or classroom furnishings) compared to California, Mississippi, Georgia, and Alabama requesting technological supplies.
-
-![Most Common Resource by State](https://github.com/jonhartm/SI699_Project/blob/master/images/resource_by_state_cropped.png)
-
-Additionally, we thought that the amount each project requested might have impact the completion rate so we examined the median completion price by state (below) and discovered that while the southern states had a lower rate of completion, the median cost of their projects wasn't as high as the Pacific Northwest (which had a higher completion rate).
-
-![Median Completion Price by State](https://github.com/jonhartm/SI699_Project/blob/master/images/median_price_cropped.png)
-
-### Baseline Classifier/Evaluation
-To determine a baseline for evaluation against our future prediction models, we ran a greedy logistic regression and found the following features to be most significant in determining project success:
-* rural vs. urban
-* poverty level
-* subject area
-    + positively associated subject areas: sports, music, environmental science
-    + negatively associated subject areas: fitness, language, college prep
-* resource type
-* number of students impact
-* state
-* project cost
-* Teaching for America status
-* Honorific
-
-What was most surprising about the above features was the importance of a teacher's Teacher for America status and their honorific. A teacher who is a part of the Teach for America program or who had the title of "Mrs." or "Ms." was more likely to have their projects fully funded. 
-
-## Methodology
-### Feature Exploration/Selection
-A greedy logistic regression gave us an F1 score of ~0.4997 and so we then tried a few other prediction models including: random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
-
-![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
-
-From our original list, we discovered a few other features that were significant to our model such as the month in which the project was submitted, the log of the total price of the project, and the log value of the number of students reached. We also came across many other features&mdash;day of the week, magnet/charter school status, poverty level&mdash;were not significant and didn't work out when attempting to improve our model.
-
-From our list of features determined by logistic regression greedy feature selection, we ran chi square tests on features and ranked them to determine the top 10:
-* Teach for America status
-* Rural
-* Urban
-* Mrs.
-* Ms.
-* April
-* May
-* September
-* High Poverty
-* Highest Poverty
-
-### Geospatial Data
-
-### Text Analysis
 
 ### Findings and Outcomes
 
