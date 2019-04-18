@@ -50,17 +50,19 @@ From this we were able to identify the region a school is located in as a fairly
 ## Text Analysis
 The data set also contained the text of the essays for the majority (~95%) of the projects. We applied Latent Dirichlet analysis to identify 12 distinct topics from the text of these essays. The top 20 most significant terms in these topics are: 
 
-1. kid,famili,commun,go,us,know,life,there,team,parent,just,been,food,program,if,money,wa,over,thing,first
-1. scienc,hand,life,understand,interest,explor,novel,magazin,text,studi,around,topic,engag,knowledg,real,own,inform,discuss,anim,unit
-1. math,game,hand,fun,center,concept,play,practic,engag,build,manipul,understand,number,kindergarten,while,small,learner,mathemat,explor,develop
-1. comput,access,research,program,scienc,tablet,present,laptop,engag,tool,lesson,lab,video,futur,interact,chromebook,projector,share,prepar,internet
-1. suppli,paper,pencil,printer,print,success,color,colleg,test,basic,calcul,if,math,complet,board,marker,hard,without,copi,notebook
-1. stori,write,pictur,camera,share,listen,own,record,commun,video,digit,hear,author,could,photo,charact,great,parent,word,voic
-1. art,creativ,paint,artist,cultur,suppli,color,draw,languag,commun,own,histori,design,express,explor,paper,divers,show,imagin,inspir
-1. write,word,organ,kindergarten,letter,center,first,keep,small,place,practic,suppli,dure,own,writer,board,independ,know,learner,us
-1. reader,librari,languag,english,listen,interest,literaci,learner,first,comprehens,access,independ,success,vocabulari,struggl,enjoy,text,improv,fluenci,build
-1. sit,move,chair,comfort,while,rug,seat,physic,place,carpet,desk,space,dure,ball,play,focu,environ,movement,tabl,room
-1. commun,special,disabl,social,academ,success,support,behavior,challeng,posit,autism,bulli,feel,emot,environ,life,sensori,develop,goal,peer
-1. music,ipad,instrument,play,app,program,perform,band,comput,song,headphon,sound,there,practic,ipad_mini,sing,access,drum,us,kid
+1. kid, famili, commun, go, us, know, life, there, team, parent, just, been, food, program, if, money, wa, over, thing, first
+1. scienc, hand, life, understand, interest, explor, novel, magazin, text, studi, around, topic, engag, knowledg, real, own, inform, discuss, anim, unit
+1. math, game, hand, fun, center, concept, play, practic, engag, build, manipul, understand, number, kindergarten, while, small, learner, mathemat, explor, develop
+1. comput, access, research, program, scienc, tablet, present, laptop, engag, tool, lesson, lab, video, futur, interact, chromebook, projector, share, prepar, internet
+1. suppli, paper, pencil, printer, print, success, color, colleg, test, basic, calcul, if, math, complet, board, marker, hard, without, copi, notebook
+1. stori, write, pictur, camera, share, listen, own, record, commun, video, digit, hear, author, could, photo, charact, great, parent, word, voic
+1. art, creativ, paint, artist, cultur, suppli, color, draw, languag, commun, own, histori, design, express, explor, paper, divers, show, imagin, inspir
+1. write, word, organ, kindergarten, letter, center, first, keep, small, place, practic, suppli, dure, own, writer, board, independ, know, learner, us
+1. reader, librari, languag, english, listen, interest, literaci, learner, first, comprehens, access, independ, success, vocabulari, struggl, enjoy, text, improv, fluenci, build
+1. sit, move, chair, comfort, while, rug, seat, physic, place, carpet, desk, space, dure, ball, play, focu, environ, movement, tabl, room
+1. commun, special, disabl, social, academ, success, support, behavior, challeng, posit, autism, bulli, feel, emot, environ, life, sensori, develop, goal, peer
+1. music, ipad, instrument, play, app, program, perform, band, comput, song, headphon, sound, there, practic, ipad_mini, sing, access, drum, us, kid
+
+![Difference in Completed Status by Proposal Topic](https://github.com/jonhartm/SI699_Project/blob/master/images/diffincompletebytopic.png)
 
 Chi-squared testing of the dominant topic of each essay indicates that essays associated with Topics 2 and 7 are most likely to receive full funding, whereas Topics 10, 6, and 4 were all associated with lower levels of funding.
