@@ -20,11 +20,11 @@ From a literature review of a similar project based on Kiva, we identified log(t
 * if the teacher indicated their status as a "Teach for America" educator
 * the month the proposal was submitted
     + June/July/August/September and December/January are the most likely months
-* poverty level of the school (high or highest poverty
+* poverty level of the school (high or highest poverty)
 * resource type (books/supplies)
 * content area (music/environmental science/math/literacy/language)
 
-A logistic regression on our identified feature set gave us an F1 score of ~0.4997 and so we then tried a few other prediction models including: random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
+A logistic regression on our identified feature set gave us an F1 score of ~0.4997 and so we then tried a few other more complex prediction models including: Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
 
 ![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
 
@@ -33,7 +33,7 @@ The data set included a Latitude/Longitude for each school, so we were able to l
 
 ![Projects by State](https://github.com/jonhartm/SI699_Project/blob/master/images/overall_map_cropped.png)
 
-We decided then to look at things regionally and discovered some regional variation within the projects. In the map below, you can see that project completion rates vary state to state. The darker blue colours indicates a lower completion rate and the southern states, such as South Carolina, Georgia, and Alabama have a lower completion rate compared to states like Washington or New Hampshire.
+We decided then to look at things regionally and discovered some regional variation within the projects. In the map below, you can see that project completion rates vary state to state. The darker blue colors indicates a lower completion rate and the southern states, such as South Carolina, Georgia, and Alabama have a lower completion rate compared to states like Washington or New Hampshire.
 
 ![Completion Rate by State](https://github.com/jonhartm/SI699_Project/blob/master/images/compl_rate_overall_map_cropped.png))
 
