@@ -1,6 +1,6 @@
 ## Raw Data Features and Preliminary Feature Engineering
 
-The first set of features we looked at were just the indicators straight from the data set. All but two of the 44 variables were categorical&mdash;the total price of the requested resources and the number of students affected. Using a logistical regression with greedy feature selection we found the following features to be significant:
+The first set of features we looked at were just the indicators straight from the data set. All but two of the 44 variables were categorical&mdash;the total price of the requested resources and the number of students affected. Using a logistical regression with greedy feature selection we found the following features to be significant for our baseline model:
 * if the school is in a urban school district
 * poverty level of the school (high or highest poverty)
 * subject area
