@@ -33,7 +33,7 @@ The data set included a Latitude/Longitude for each school, so we were able to l
 
 ![Projects by State](https://github.com/jonhartm/SI699_Project/blob/master/images/overall_map_cropped.png)
 
-We decided then to look at things regionally and discovered some regional variation within the projects. In the map below, you can see that project completion rates vary state to state. The darker blue colors indicates a lower completion rate and the southern states, such as South Carolina, Georgia, and Alabama have a lower completion rate compared to states like Washington or New Hampshire.
+We decided then to look at things regionally and discovered some regional variation within the projects. In the map below, you can see that project completion rates vary state to state. The darker blue colors indicates a lower completion rate and the southern states, such as South Carolina, Georgia, and Alabama have a lower average completion rate when compared to states like Washington or New Hampshire.
 
 ![Completion Rate by State](https://github.com/jonhartm/SI699_Project/blob/master/images/compl_rate_overall_map_cropped.png))
 
@@ -48,7 +48,7 @@ We wondered if perhaps this data was skewed by the resources asked and when we p
 From this we were able to identify the region a school is located in as a fairly significant feature&mdash;specifically projects for schools which were located in the Northeast are more likely to be funded than the average, and projects from schools in the South were less likely to be funded.
 
 ## Text Analysis
-The data set also contained the text of the essays for the majority of the projects. We applied Latent Dirichlet analysis to identify 12 distinct topics from the text of these essays. The top 20 most significant terms in these topics are: 
+The data set also contained the text of the essays for the majority (~95%) of the projects. We applied Latent Dirichlet analysis to identify 12 distinct topics from the text of these essays. The top 20 most significant terms in these topics are: 
 
 1. kid,famili,commun,go,us,know,life,there,team,parent,just,been,food,program,if,money,wa,over,thing,first
 1. scienc,hand,life,understand,interest,explor,novel,magazin,text,studi,around,topic,engag,knowledg,real,own,inform,discuss,anim,unit
