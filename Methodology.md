@@ -24,7 +24,7 @@ From a literature review of a similar project based on Kiva, we identified log(t
 * resource type (books/supplies)
 * content area (music/environmental science/math/literacy/language)
 
-A greedy logistic regression gave us an F1 score of ~0.4997 and so we then tried a few other prediction models including: random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
+A logistic regression on our identified feature set gave us an F1 score of ~0.4997 and so we then tried a few other prediction models including: random classifier, Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
 
 ![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
 
