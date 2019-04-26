@@ -29,7 +29,7 @@ A logistic regression on our identified feature set gave us an F1 score of ~0.49
 ![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
 
 ## Geospatial Analysis
-The data set included a Latitude/Longitude for each school, so we were able to leverage GeoPandas to do some geographical analysis. The data is split approximately 60/30/10 Urban/Suburban/Rural, and a quick plot of every data point shows that it more or less follows the population density of the US.
+The data set included a Latitude/Longitude for each school, so we were able to leverage the [GeoPandas](http://geopandas.org/)package to do some geographical analysis. The data is split approximately 60/30/10 Urban/Suburban/Rural, and a quick plot of every data point shows that it more or less follows the population density of the US.
 
 ![Projects by State](https://github.com/jonhartm/SI699_Project/blob/master/images/overall_map_cropped.png)
 
@@ -48,7 +48,7 @@ We wondered if perhaps this data was skewed by the resources asked and when we p
 From this we were able to identify the region a school is located in as a fairly significant feature&mdash;specifically projects for schools which were located in the Northeast are more likely to be funded than the average, and projects from schools in the South were less likely to be funded.
 
 ## Text Analysis
-The data set also contained the text of the essays for the majority (~95%) of the projects. After cleaning and tokenizing the essays, we selected a k of 12 for Latent Dirichlet Analysis based on coherence and perplexity scores.  The top 20 most significant terms in these topics are: 
+The data set also contained the text of the essays for the majority (~95%) of the projects. After cleaning and tokenizing the essays, we selected a k of 12 for Latent Dirichlet Analysis based on coherence and perplexity scores. LDA was modeled with the [gensim](https://radimrehurek.com/gensim/) python package. The top 20 most significant terms in these topics are: 
 
 1. kid, famili, commun, go, us, know, life, there, team, parent, just, been, food, program, if, money, wa, over, thing, first
 1. scienc, hand, life, understand, interest, explor, novel, magazin, text, studi, around, topic, engag, knowledg, real, own, inform, discuss, anim, unit
