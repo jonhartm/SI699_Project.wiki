@@ -48,7 +48,7 @@ We wondered if perhaps this data was skewed by the resources asked and when we p
 From this we were able to identify the region a school is located in as a fairly significant feature&mdash;specifically projects for schools which were located in the Northeast are more likely to be funded than the average, and projects from schools in the South were less likely to be funded.
 
 ## Text Analysis
-The data set also contained the text of the essays for the majority (~95%) of the projects. We applied Latent Dirichlet analysis to identify 12 distinct topics from the text of these essays. The top 20 most significant terms in these topics are: 
+The data set also contained the text of the essays for the majority (~95%) of the projects. After cleaning and tokenizing the essays, we selected a k of 12 for Latent Dirichlet Analysis based on coherence and perplexity scores.  The top 20 most significant terms in these topics are: 
 
 1. kid, famili, commun, go, us, know, life, there, team, parent, just, been, food, program, if, money, wa, over, thing, first
 1. scienc, hand, life, understand, interest, explor, novel, magazin, text, studi, around, topic, engag, knowledg, real, own, inform, discuss, anim, unit
@@ -64,3 +64,6 @@ The data set also contained the text of the essays for the majority (~95%) of th
 1. music, ipad, instrument, play, app, program, perform, band, comput, song, headphon, sound, there, practic, ipad_mini, sing, access, drum, us, kid
 
 Of these, Topics 2 & 7 were significantly related to successful proposals and Topics 10, 6 & 4 were related to unsuccessful proposals. Relatedly, essays which contained Topic 7 but which had another topic as the dominant were also related to successful proposals, but with less significance. 
+
+## Sentiment Analysis
+Using the [VADER Sentiment](https://github.com/cjhutto/vaderSentiment) package, we looked at the positive, negative, neutral, and combined sentiment for each essay as well as the opening sentence. Although most scores were not correlated with either success or failure, the negativity score of the opening sentence of an essay was somewhat relevant to the overall success of the proposal. 
