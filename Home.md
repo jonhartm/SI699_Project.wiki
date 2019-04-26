@@ -81,9 +81,8 @@ funding to help lower the project cost and increase project completion.
 
 Evidently, there is a disparity between education funding provided by the government and need especially in urban and high poverty areas. Most surprising is the funding requested for basic supplies and in the language, history, and art sectors. In the last few years, the focus has been on STEM related education but as evident from the data here, teachers and donors (and therefore citizens) are prioritizing funding for the humanities in the education system.
 
-**Conclusions**
-
-We integrated ethnic breakdown into our analysis and we discovered that schools with a higher proportion of Black, non-Hispanic students had a higher need for projects involving Topic 4 (Figure 4). We would have loved to examine this trend more thoroughly among other ethnicities.
+### Future Work
+We integrated ethnic breakdown into our analysis and we discovered that schools with a higher proportion of Black, non-Hispanic students had a higher need for projects involving Topic 4. We would have loved to examine this trend more thoroughly among other ethnicities.
 If time permitted, we also would have liked to examine government spending data into our analysis to examine the relationship between federal and state funding levels and project requests.
 Donors obviously have preferences and biases when selecting projects to fund as evident by their choice to fund projects in the humanities and within their own community. It would be very enlightening to include persuasion and social influence theories, such as in-group vs. out-group, to predict and impact project success.
 
