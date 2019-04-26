@@ -46,11 +46,46 @@ After downloading and importing the data, we had to do some data cleaning which 
 Above is a bar chart that represents the funding status of all projects as separated by grade level.
 
 ### Findings and Outcomes
+*Features most related to successful proposals*:
+* Low Dollar Amounts
+* Urban School District
+* Honorific (Mrs. or Ms.)
+* Identifies as Teach For America Educator
+* Month Proposal Is Submitted
+  * Aug/Sept - Beginning of School Year
+  * Dec/Jan - Holiday Season
+* Very High/High Poverty
+* Resource Type
+  * Books, Musical Instruments, Science Equipment
+* Content Area
+  * Language, History, Arts
 
-### Discussion
+*Features most related to failed proposals*:
+* High Dollar Amounts
+* Requests for Technology
+* Geographic region
+  * South
 
-### Limitations
+### Recommendations/Conclusion
+
+**Teachers**
+
+While factors like school location or poverty level are uncontrollable, teachers can try to increase the likelihood of project success by making requests around August, September, and December, involving topics surrounding engagement, knowledge, culture, language, and design, and attempting to keep project price low.
+
+**DonorsChoose.org**
+
+As geographic region and urban vs. rural school districts play a role in project success DonorsChoose.org can bolster these projects in their filtering system as donors search through projects in an effort to help project success. Additionally, since high cost projects have a lower likelihood of funding, perhaps DonorsChoose.org can help subsidize
+funding to help lower the project cost and increase project completion.
+
+**Government**
+
+Evidently, there is a disparity between education funding provided by the government and need especially in urban and high poverty areas. Most surprising is the funding requested for basic supplies and in the language, history, and art sectors. In the last few years, the focus has been on STEM related education but as evident from the data here, teachers and donors (and therefore citizens) are prioritizing funding for the humanities in the education system.
+
+**Conclusions**
+
+We integrated ethnic breakdown into our analysis and we discovered that schools with a higher proportion of Black, non-Hispanic students had a higher need for projects involving Topic 4 (Figure 4). We would have loved to examine this trend more thoroughly among other ethnicities.
+If time permitted, we also would have liked to examine government spending data into our analysis to examine the relationship between federal and state funding levels and project requests.
+Donors obviously have preferences and biases when selecting projects to fund as evident by their choice to fund projects in the humanities and within their own community. It would be very enlightening to include persuasion and social influence theories, such as in-group vs. out-group, to predict and impact project success.
 
 ### Authors and Acknowledgement
-
-### Project Status
+This is a final project presentation of SI 699: Big Data Analytics. We thank Professor Qiaozhu Mei for his guidance and encouragement and our fellow classmates for their feedback and support.
