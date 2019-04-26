@@ -24,7 +24,7 @@ From a literature review of a similar project based on Kiva, we identified log(t
 * resource type (books/supplies)
 * content area (music/environmental science/math/literacy/language)
 
-A logistic regression on our identified feature set gave us an F1 score of ~0.4997 and so we then tried a few other more complex prediction models including: Extra Trees, Random Forest, Linear SVC, Ada Boost, and Gradient Boosted.
+A logistic regression on our identified feature set gave us an F1 score of ~0.4997. Accuracy could be improved with more complex models, as in the below table, however as we were more concerned with identifying significant features rather than maximizing the accuracy of a model, we used a combination of a simple logistic regression and statistical tests. Should the model be important in the future, the Gradient Boosted Random Forest consistently outperformed the other models. 
 
 ![Classifier F1 Scores](https://raw.githubusercontent.com/jonhartm/SI699_Project/master/images/classifierf1scores.png)
 
@@ -63,6 +63,4 @@ The data set also contained the text of the essays for the majority (~95%) of th
 1. commun, special, disabl, social, academ, success, support, behavior, challeng, posit, autism, bulli, feel, emot, environ, life, sensori, develop, goal, peer
 1. music, ipad, instrument, play, app, program, perform, band, comput, song, headphon, sound, there, practic, ipad_mini, sing, access, drum, us, kid
 
-![Difference in Completed Status by Proposal Topic](https://github.com/jonhartm/SI699_Project/blob/master/images/diffincompletebytopic.png)
-
-Chi-squared testing of the dominant topic of each essay indicates that essays associated with Topics 2 and 7 are most likely to receive full funding, whereas Topics 10, 6, and 4 were all associated with lower levels of funding.
+Of these, Topics 2 & 7 were significantly related to successful proposals and Topics 10, 6 & 4 were related to unsuccessful proposals. Relatedly, essays which contained Topic 7 but which had another topic as the dominant were also related to successful proposals, but with less significance. 
